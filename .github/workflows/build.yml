@@ -66,4 +66,3 @@ jobs:
           gh release create "build-${{ github.run_number }}" "$PROJECT_DIR"/target/*.jar \
             --title "BattleRoyale build ${{ github.run_number }}" \
             --notes "Automatic build from commit ${{ github.sha }}"
-            
